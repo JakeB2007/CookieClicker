@@ -1,0 +1,2 @@
+/Users/jakebignell/Documents/Projects/Cookie Clicker Game/CMakeFiles/edit_cache.dir
+/Users/jakebignell/Documents/Projects/Cookie Clicker Game/CMakeFiles/rebuild_cache.dir
